@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>حذف البيانات — SNTP سوق سانتيبي</title>
+<title>حذف البيانات والحساب — SNTP سوق سانتيبي</title>
 <style>
   :root { --bg:#f6f1e7; --ink:#1a1a1a; --muted:#5a5a5a; --green:#0f3d3e; --line:#dcd3c4; }
   * { box-sizing: border-box; }
@@ -26,92 +26,146 @@
 </head>
 <body>
 <main>
-  <h1>حذف البيانات</h1>
-  <p class="muted">تطبيق SNTP · سوق سانتيبي (<strong>dz.sntp.market</strong>) — آخر تحديث: 5 ديسمبر 2026</p>
+  <h1>حذف البيانات والحساب</h1>
+  <p class="muted">تطبيق SNTP · سوق سانتيبي (<strong>dz.sntp.market</strong>) — آخر تحديث: 1 يناير 2027</p>
 
   <div class="card">
     <strong>الأسرع:</strong> من داخل التطبيق مباشرة — الإعدادات ← «حذف حسابي وبياناتي».
-    يتم الحذف فوراً ولا يمكن التراجع.
+    يحذف الخادم كل البيانات المرتبطة بهويتك، ويلغي حسابك (حساب التاجر بالبريد إن وُجد
+    والهوية المجهولة معاً)، ثم يمحو الجلسة المحلية. الحذف نهائي ولا يمكن التراجع.
   </div>
 
   <h2>1. ما يُحذف ومتى</h2>
-  <p>التطبيق يستخدم هوية مجهولة (Anonymous Auth): لا اسم، لا بريد، لا رقم هاتف.
-     البيانات المرتبطة بك هي معرّف مجهول مربوط بمعرّف الجهاز. عند طلب الحذف:</p>
+  <p>يبدأ الزائر بهوية مجهولة مربوطة بمعرّف جهاز عشوائي. ولمن يريد التصويت أو إضافة محل
+     أو طلب إعلان أن ينشئ حساب تاجر بالبريد الإلكتروني وكلمة السر. عند طلب الحذف:</p>
   <table>
     <tr><th>البيانات</th><th>الإجراء</th><th>المدة</th></tr>
+    <tr><td>حساب التاجر (البريد الإلكتروني وكلمة السر) والهوية المجهولة على الخادم</td><td>إلغاء نهائي وحذف</td><td>فوراً</td></tr>
     <tr><td>الملف الشخصي (سمعة، نقاط، مستوى)</td><td>حذف نهائي</td><td>فوراً</td></tr>
-    <tr><td>التصويتات والتوقعات والمنح</td><td>حذف نهائي</td><td>فوراً</td></tr>
-    <tr><td>الإشعارات وسجلّها</td><td>حذف نهائي</td><td>فوراً</td></tr>
-    <tr><td>سجلّ الشراء ورمز الاشتراك</td><td>حذف نهائي</td><td>فوراً</td></tr>
-    <tr><td>الهوية المجهولة على الخادم</td><td>إلغاء نهائي</td><td>فوراً</td></tr>
-    <tr><td>الرمز المحلي على الجهاز</td><td>حذف نهائي</td><td>فوراً</td></tr>
-    <tr><td>صور المحلات والبلاغات التي أرسلتها</td><td>حذف نهائي</td><td>فوراً</td></tr>
-    <tr><td>التصويتات الخام المجهولة (بلا هوية)</td><td>حذف تلقائي</td><td>خلال 30 يوماً</td></tr>
+    <tr><td>التصويتات (تصويت التاجر وتصويتات الجهاز) والتوقعات وسجلّها</td><td>حذف نهائي</td><td>فوراً</td></tr>
+    <tr><td>المنح والاستحقاقات وسجلات الشراء والرموز والبوست المجاني وطلبات الإعلانات</td><td>حذف نهائي</td><td>فوراً</td></tr>
+    <tr><td>البلاغات والملاحظات وطلبات إضافة المحلات أو ادعائها ومراجعات الإدارة التي قمت بها</td><td>حذف نهائي</td><td>فوراً</td></tr>
+    <tr><td>صور المحلات التي رفعتها</td><td>حذف نهائي من التخزين</td><td>فوراً</td></tr>
+    <tr><td>الرمز المحلي والبيانات المحلية على الجهاز</td><td>حذف نهائي</td><td>فوراً</td></tr>
+    <tr><td>التصويتات الخام المجهولة غير المرتبطة بهوية</td><td>حذف تلقائي</td><td>خلال 30 يوماً</td></tr>
+    <tr><td>سجل الحالة اليومي المجمّع</td><td>حذف تلقائي</td><td>خلال 31 يوماً</td></tr>
   </table>
-  <p>سجلّات مجمّعة لا تُنسب إلى شخص (مثل «السوق مفتوح الآن») تبقى لأنها لا تحتوي
-     أي بيانات شخصية.</p>
 
-  <h2>2. طريقة الحذف داخل التطبيق</h2>
+  <h2>2. ما يبقى بعد الحذف</h2>
+  <ul>
+    <li><strong>دليل المحلات:</strong> إذا كان لك محل منشور بعد الموافقة (الاسم والهاتف والموقع)
+      تبقى بطاقته في الدليل دون أي ربط بحسابك؛ لحذف البطاقة أيضاً راسلنا من بريد التسجيل.</li>
+    <li><strong>الحالة المجمّعة للسوق وسجلّها اليومي:</strong> بيانات إحصائية غير مرتبطة بهوية.</li>
+    <li><strong>فواتير Google Play:</strong> يحتفظ بها Google وفق سياساتها (انظر القسم 4).</li>
+  </ul>
+
+  <h2>3. الحذف من داخل التطبيق</h2>
   <ol>
     <li>افتح تطبيق <strong>SNTP سوق سانتيبي</strong>.</li>
     <li>اذهب إلى <strong>الإعدادات</strong>.</li>
     <li>اختر <strong>«حذف حسابي وبياناتي»</strong>.</li>
-    <li>أكّد. يحذف الخادم كل ما في الجدول أعلاه ويُلغي الهوية فوراً.</li>
+    <li>أكّد. يحذف الخادم كل ما في الجدول أعلاه، ويلغي الحساب والهوية فوراً.</li>
   </ol>
 
-  <h2>3. إن لم يعد التطبيق مثبّتاً عندك</h2>
-  <p>راسلنا من <a href="https://github.com/toufikben/sntp-market/issues">صفحة الدعم</a>
-     واذكر معرّف الجهاز إن كان متاحاً (يظهر في الإعدادات ← «حول») أو تاريخ آخر استخدام
-     تقريبي. سنحذف الصفوف المرتبطة خلال <strong>30 يوماً</strong> كحد أقصى، ونؤكّد لك
-     بالرد. لا نطلب أي وثيقة هوية لأننا لا نحتفظ باسم أو بريد.</p>
+  <h2>4. طلب الحذف من الويب (بدون التطبيق)</h2>
+  <ol>
+    <li>أرسل بريداً إلى
+      <a href="mailto:www.toufik.bendjeddah@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AD%D8%B0%D9%81%20%D8%A7%D9%84%D8%AD%D8%B3%D8%A7%D8%A8%20-%20SNTP">www.toufik.bendjeddah@gmail.com</a>
+      بعنوان «طلب حذف الحساب - SNTP».</li>
+    <li>اذكر بريد حساب التاجر إن وُجد، أو معرّف الجهاز إن كان متاحاً (الإعدادات ← «حول»)،
+      أو تاريخ آخر استخدام تقريبي ونوع الجهاز.</li>
+    <li>إن كان الطلب عن حساب تاجر فأرسله من عنوان البريد المسجّل نفسه، أو أرفق إثبات الشراء
+      من Google Play إن وُجد، حتى لا نحذف حساب غيرك.</li>
+    <li>نحذف الصفوف المرتبطة خلال <strong>30 يوماً</strong> كحد أقصى ونؤكّد لك بالرد.
+      لا نطلب أي وثيقة هوية رسمية.</li>
+  </ol>
 
-  <h2>4. بيانات الدفع</h2>
+  <h2>5. بيانات الدفع</h2>
   <p>المشتريات تمرّ عبر Google Play. حذف الحساب يحذف سجلّ الشراء من خادمنا، لكن
      <strong>Google Play يحتفظ بسجلّ الفواتير</strong> لدى Google بحسب سياساتها.
      لإدارة ذلك: <a href="https://play.google.com/store/account">حساب Google Play</a>.
      إلغاء الاشتراك يتم من متجر Play، لا من التطبيق.</p>
 
-  <h2>5. ملاحظة</h2>
-  <p>الحذف نهائي. لا يمكن استرجاع السمعة أو التوقعات بعد التأكيد. إن أردت الاحتفاظ
-     بسمعتك، لا تحذف الحساب — يكفي ألّا تصوّت.</p>
+  <h2>6. ملاحظة</h2>
+  <p>الحذف نهائي. لا يمكن استرجاع السمعة أو التوقعات أو الحساب بعد التأكيد. إن أردت
+     الاحتفاظ بسمعتك، لا تحذف الحساب — يكفي ألّا تصوّت.</p>
 
   <p class="muted"><a href="./privacy.html">سياسة الخصوصية</a></p>
 
   <hr>
 
   <div dir="ltr" lang="fr">
-    <h1>Suppression des données</h1>
-    <p class="muted">Application SNTP · Marché Santébi (<strong>dz.sntp.market</strong>) — dernière mise à jour : 5 décembre 2026</p>
+    <h1>Suppression des données et du compte</h1>
+    <p class="muted">Application SNTP · Marché Santébi (<strong>dz.sntp.market</strong>) — dernière mise à jour : 1er janvier 2027</p>
 
     <div class="card">
       <strong>Le plus simple :</strong> depuis l'application — Réglages →
-      « Supprimer mon compte et mes données ». Suppression immédiate et définitive.
+      « Supprimer mon compte et mes données ». Le serveur efface toutes les données liées à
+      votre identité, supprime votre compte (le compte commerçant par e-mail s'il existe et
+      l'identité anonyme), puis efface la session locale. Irréversible.
     </div>
 
-    <h2>1. Ce qui est supprimé</h2>
-    <p>L'application utilise une identité anonyme : aucun nom, aucun e-mail, aucun téléphone.
-      La suppression retire immédiatement le profil (réputation, points, niveau), les votes,
-      les prévisions, les récompenses, les notifications, l'historique d'achat et le jeton
-      d'achat, les photos de magasins et les signalements envoyés, puis révoque l'identité
-      anonyme côté serveur et efface le jeton local. Les votes bruts non rattachés à une
-      identité sont effacés automatiquement sous <strong>30 jours</strong>.</p>
+    <h2>1. Ce qui est supprimé et quand</h2>
+    <p>Le visiteur commence avec une identité anonyme liée à un identifiant d'appareil
+       aléatoire. Pour voter, ajouter un magasin ou demander une annonce, on peut créer un
+       compte commerçant par e-mail et mot de passe. Lors d'une demande de suppression :</p>
+    <table>
+      <tr><th>Données</th><th>Action</th><th>Délai</th></tr>
+      <tr><td>Compte commerçant (e-mail et mot de passe) et identité anonyme côté serveur</td><td>Suppression et révocation définitives</td><td>Immédiat</td></tr>
+      <tr><td>Profil (réputation, points, niveau)</td><td>Suppression définitive</td><td>Immédiat</td></tr>
+      <tr><td>Votes (vote commerçant et votes de l'appareil), prévisions et leur historique</td><td>Suppression définitive</td><td>Immédiat</td></tr>
+      <tr><td>Droits, subventions, historique d'achat, jetons, boost gratuit et demandes d'annonce</td><td>Suppression définitive</td><td>Immédiat</td></tr>
+      <tr><td>Signalements, retours, demandes d'ajout ou de revendication et actions d'administration effectuées</td><td>Suppression définitive</td><td>Immédiat</td></tr>
+      <tr><td>Photos de magasins que vous avez envoyées</td><td>Suppression définitive du stockage</td><td>Immédiat</td></tr>
+      <tr><td>Jeton et données locales sur l'appareil</td><td>Suppression définitive</td><td>Immédiat</td></tr>
+      <tr><td>Votes bruts anonymes non rattachés à une identité</td><td>Suppression automatique</td><td>Sous 30 jours</td></tr>
+      <tr><td>Historique quotidien agrégé</td><td>Suppression automatique</td><td>Sous 31 jours</td></tr>
+    </table>
 
-    <h2>2. Si l'application n'est plus installée</h2>
-    <p>Écrivez-nous via la <a href="https://github.com/toufikben/sntp-market/issues">page de support</a>
-      en indiquant l'identifiant d'appareil s'il est disponible (Réglages → « À propos »)
-      ou une date approximative de dernière utilisation. Nous supprimons les lignes
-      concernées sous <strong>30 jours</strong> au maximum et confirmons par réponse.
-      Aucun justificatif d'identité n'est demandé, car nous ne conservons ni nom ni e-mail.</p>
+    <h2>2. Ce qui reste après la suppression</h2>
+    <ul>
+      <li><strong>Annuaire des magasins :</strong> une fiche publiée après modération
+        (nom, téléphone, position) reste dans l'annuaire sans aucun lien avec votre compte ;
+        pour retirer aussi la fiche, écrivez-nous depuis l'adresse d'inscription.</li>
+      <li><strong>État agrégé du marché et son historique quotidien :</strong> données
+        statistiques non rattachées à une identité.</li>
+      <li><strong>Factures Google Play :</strong> conservées par Google selon ses politiques
+        (voir section 4).</li>
+    </ul>
 
-    <h2>3. Paiements</h2>
+    <h2>3. Suppression depuis l'application</h2>
+    <ol>
+      <li>Ouvrez l'application <strong>SNTP · Marché Santébi</strong>.</li>
+      <li>Allez dans <strong>Réglages</strong>.</li>
+      <li>Choisissez <strong>« Supprimer mon compte et mes données »</strong>.</li>
+      <li>Confirmez. Le serveur efface tout le tableau ci-dessus et révoque le compte
+        ainsi que l'identité immédiatement.</li>
+    </ol>
+
+    <h2>4. Demande de suppression par le web (sans l'application)</h2>
+    <ol>
+      <li>Écrivez à
+        <a href="mailto:www.toufik.bendjeddah@gmail.com?subject=Demande%20de%20suppression%20-%20SNTP">www.toufik.bendjeddah@gmail.com</a>
+        avec l'objet « Demande de suppression - SNTP ».</li>
+      <li>Indiquez l'e-mail du compte commerçant s'il existe, ou l'identifiant d'appareil
+        s'il est disponible (Réglages → « À propos »), ou une date approximative de dernière
+        utilisation et le type d'appareil.</li>
+      <li>Pour un compte commerçant, envoyez la demande depuis l'adresse inscrite ou joignez
+        un justificatif d'achat Google Play s'il existe, afin de ne pas supprimer le compte
+        d'autrui.</li>
+      <li>Nous supprimons les lignes concernées sous <strong>30 jours</strong> au maximum et
+        confirmons par réponse. Aucune pièce d'identité officielle n'est demandée.</li>
+    </ol>
+
+    <h2>5. Paiements</h2>
     <p>Les achats passent par Google Play. La suppression retire l'historique d'achat de
       notre serveur, mais <strong>Google conserve les factures</strong> selon ses propres
       politiques. Pour les gérer : <a href="https://play.google.com/store/account">compte Google Play</a>.
       L'annulation d'un abonnement se fait depuis le Play Store, pas dans l'application.</p>
 
-    <h2>4. Remarque</h2>
-    <p>La suppression est définitive : la réputation et les prévisions ne peuvent pas être
-      restaurées. Pour conserver sa réputation, il suffit de ne plus voter.</p>
+    <h2>6. Remarque</h2>
+    <p>La suppression est définitive : la réputation, les prévisions et le compte ne peuvent
+      pas être restaurés. Pour conserver sa réputation, il suffit de ne plus voter.</p>
 
     <p class="muted"><a href="./privacy.html">Politique de confidentialité</a></p>
   </div>
